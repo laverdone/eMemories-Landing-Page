@@ -42,24 +42,24 @@
         footer { text-align: center; padding: 40px 20px; font-size: 0.9em; color: #6c757d; }
         footer a { color: #2575fc; text-decoration: none; }
        .video-container {
-    position: relative;
-    width: 100%;
-    max-width: 400px; /* Limita la larghezza per i video verticali */
-    margin: 0 auto 20px auto;
-    aspect-ratio: 9 / 16; /* Mantiene le proporzioni di uno Shorts */
-    background-color: #000; /* Sfondo nero durante il caricamento */
-    border-radius: 10px;
-    overflow: hidden; /* Nasconde eventuali bordi dell'iframe */
-}
+            position: relative;
+            width: 100%;
+            max-width: 400px; /* Limita la larghezza per i video verticali */
+            margin: 0 auto 20px auto;
+            aspect-ratio: 9 / 16; /* Mantiene le proporzioni di uno Shorts */
+            background-color: #000; /* Sfondo nero durante il caricamento */
+            border-radius: 10px;
+            overflow: hidden; /* Nasconde eventuali bordi dell'iframe */
+        }
 
-.video-container iframe {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border: none; /* Rimuove il bordo predefinito */
-}
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none; /* Rimuove il bordo predefinito */
+        }
 
 /* Rimuovi la vecchia regola media query per .video-placeholder */
     </style>
@@ -102,7 +102,14 @@
 
         <section class="video-section">
             <h2>Guarda eMemories in azione</h2>
-            <div class="video-placeholder"><iframe width="315" height="560" src="https://www.youtube.com/embed/_gXQpG9OTnI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+            <div class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/_gXQpG9OTnI" 
+                    title="eMemories in azione" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
             <p>Un breve video che mostra quanto sia semplice creare un ricordo indelebile.</p>
         </section>
 
